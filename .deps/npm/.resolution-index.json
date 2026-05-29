@@ -1,0 +1,10 @@
+{
+  "contracts/SimpleStorage.sol": {
+    "__sources__": {
+      "contracts/SimpleStorage.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.8;\n\ncontract SimpleStorage{\n\n    //This gets initialized to zero\n    uint256  favoriteNumber ;\n\n\n    //type\n    struct People {\n        uint256 favoriteNumber;\n        string name;\n\n    }\n   // uint256[] public favoriteNumberList ;\n    People [] public  people;\n\n    function store(uint256 _favoriteNumber) public {\n        favoriteNumber = _favoriteNumber;\n        retrieve();\n         //testVar = uint2565;\n    }\n    //view , pure\n    function retrieve() public view returns(uint256){\n        return favoriteNumber;\n    }\n    function addPerson(string memory _name, uint256 _favoriteNumber) public {\n        people.push(People(_favoriteNumber, _name));\n    }\n}\n    ",
+        "file": "contracts/SimpleStorage.sol"
+      }
+    }
+  }
+}
